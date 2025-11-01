@@ -43,13 +43,13 @@
 
 
 /* Main Navbar */
-/* .nav1 {
+.nav1 {
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 20px 50px;
   border-bottom: 1px solid #f0f0f0;
-} */
+} 
 
 .logo {
   display: flex;
@@ -86,10 +86,14 @@
   display: flex;
   align-items: center;
   gap: 25px;
+  padding: 10px 10px;
+  border-radius: 50px;
 }
 
 .nav-links li:hover {
-  text-decoration: underline;
+  
+  background-color:#f4e3db;
+  transition: 1000ms;
 }
 
 /* Right Section */
